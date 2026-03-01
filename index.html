@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taskly | Premium Task Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta
+      name="description"
+      content="A sleek, premium task tracker to manage your daily objectives with ease."
+    />
+  </head>
+  <body>
+    <main class="app-container">
+      <header>
+        <div class="logo-area">
+          <div class="logo-icon">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <h1>Taskly</h1>
+        </div>
+        <p class="subtitle">Streamline your productivity</p>
+      </header>
+
+      <section class="input-section">
+        <div class="input-wrapper">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="Add a new task..."
+            aria-label="New task description"
+          />
+          <button id="addTaskBtn" aria-label="Add Task">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <section class="tasks-section">
+        <div class="task-stats">
+          <span id="pendingCount">0 Pending</span>
+          <span class="dot">•</span>
+          <span id="completedCount">0 Completed</span>
+        </div>
+        <ul id="taskList">
+          <!-- Tasks will be rendered here -->
+        </ul>
+        <div id="emptyState" class="empty-state">
+          <p>No tasks yet. Start your day by adding one!</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
